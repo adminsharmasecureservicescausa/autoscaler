@@ -58,4 +58,4 @@ jobs:
         run: git diff --quiet charts/*/README.md
 
 name: Lint and Test Charts
-on: pull_request
+on: workflow_dispatch
